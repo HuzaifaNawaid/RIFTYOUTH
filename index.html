@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>RIFTYOUTH™ — Off the Grid | Streetwear</title>
+  <meta name="description" content="Explore RIFTYOUTH Drop 001. Oversized graphic tees, washed hoodies, racing jackets and wide-leg denim. See the looks and build your fit.">
+  <link rel="icon" href="assets/rift.svg">
+  <link rel="preload" href="assets/anton.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/grid.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="script.js?v=6" defer></script>
+</head>
+<body id="top">
+  <div class="closet" aria-hidden="true"><div class="door left-door"><i></i><b>RIFT</b></div><div class="door right-door"><i></i><b>YOUTH</b></div></div>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16.2 16.2 5.6 5.6"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.9 13C-2.1 6.7 6.3-.9 12 5.8 17.7-.9 26.1 6.7 20.1 13Z"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4.3 7.4h15.4L21 21.8H3Z"/><path d="M8.4 9V5.8a3.6 3.6 0 1 1 7.2 0V9"/></symbol>
+    <symbol id="chev" viewBox="0 0 24 24"><path d="m8.7 5 7 7-7 7"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol>
+    <symbol id="burst" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="m20 0 2.9 12.8L34 6l-6.8 11.1L40 20l-12.8 2.9L34 34l-11.1-6.8L20 40l-2.9-12.8L6 34l6.8-11.1L0 20l12.8-2.9L6 6l11.1 6.8Z"/></symbol>
+  </svg>
+  <a class="skip" href="#shop">Skip to clothing</a>
+  <header>
+    <button class="mobile-menu iconbtn" data-open="menu" aria-label="Open menu"><svg><use href="#bars"/></svg></button>
+    <a href="#top" class="logo" aria-label="Riftyouth home">RIFTYOUTH<sup>™</sup></a>
+    <nav aria-label="Main navigation">
+      <div class="shop-menu">
+        <button aria-expanded="false" aria-controls="categories" id="shop-toggle">Shop <svg><use href="#chev"/></svg></button>
+        <div id="categories" hidden></div>
+      </div>
+      <a href="#shop" data-filter="All" class="new">New drop</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="iconbtn" aria-label="Search" data-open="search"><svg><use href="#search"/></svg></button>
+      <button class="iconbtn" aria-label="Wishlist" data-open="saved"><svg><use href="#heart"/></svg><i id="saved-dot" hidden></i></button>
+      <button class="iconbtn" aria-label="Shopping bag" data-open="cart"><svg><use href="#bag"/></svg><span id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Campaigns" aria-roledescription="carousel">
+      <div class="stage">
+        <img class="scene current" src="assets/grid.webp" fetchpriority="high" alt="Two models under a flyover wearing a washed graphic tee and a red racing jacket">
+        <img class="scene" src="assets/rooftop.webp" alt="Vintage number 07 jersey and oxblood hoodie on a rooftop at dusk" aria-hidden="true">
+        <img class="scene" src="assets/static.webp" alt="Black graphic hoodie photographed on a city street at night" aria-hidden="true">
+      </div>
+      <div class="headline" aria-live="off">
+        <p class="edition"><i class="slashes"></i><span>Drop 001 &nbsp; / &nbsp; FW 26</span></p>
+        <h1><span>Off the</span><img src="assets/grid-ink.png" alt="Grid"></h1>
+        <a class="cta" href="#shop" data-filter="All">Shop the drop</a>
+      </div>
+    </section>
+    <div class="tape" aria-hidden="true"><div></div></div>
+    <section id="shop" class="section">
+      <div class="section-top reveal">
+        <h2>The clothing rail</h2>
+        <div class="filters" role="group" aria-label="Filter clothing"></div>
+      </div>
+      <div class="rail-frame"><div class="products" id="products" tabindex="0" role="region" aria-label="Scrollable clothing rail"></div></div>
+      <div class="rail-tools"><span id="rail-status" aria-live="polite"></span><div><button class="round prev" id="rail-prev" aria-label="Previous pieces"><svg><use href="#chev"/></svg></button><button class="round" id="rail-next" aria-label="Next pieces"><svg><use href="#chev"/></svg></button></div></div>
+    </section>
+    <section class="section" id="lookbook">
+      <div class="section-top reveal"><h2>Lookbook</h2><span class="edition"><i class="slashes"></i>Off the grid &nbsp; / &nbsp; FW 26</span></div>
+      <div class="looks">
+        <button class="look reveal" data-look="0"><img src="assets/look0.webp" alt="Red racing jacket styled with washed jeans" loading="lazy"><span>Redline</span><b>Shop look +</b></button>
+        <button class="look reveal" data-look="1"><img src="assets/look1.webp" alt="Number 07 football jersey with black cargos" loading="lazy"><span>Night shift</span><b>Shop look +</b></button>
+        <button class="look reveal" data-look="2"><img src="assets/look2.webp" alt="Charcoal graphic tee and silver chain" loading="lazy"><span>Distortion</span><b>Shop look +</b></button>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="reveal"><p class="edition"><i class="slashes"></i>About Riftyouth</p>
+        <h2>From the streets<br>of Karachi.</h2>
+        <p>RIFTYOUTH is a streetwear concept built around the city after dark. Our first drop borrows from the graphics on racing jackets, old football shirts and denim worn pale at the seams.</p>
+        <p>We cut the tees wide, let the jeans stack and leave room for you to make the fit your own.</p>
+        <a class="cta dark" href="#shop" data-filter="All">Explore the drop</a>
+      </div>
+      <figure class="reveal"><img src="assets/denim.jpg" alt="Close view of faded denim washes and worn seams" loading="lazy"><figcaption>Material study &nbsp; / &nbsp; Washed denim</figcaption></figure>
+    </section>
+    <section id="faq" class="section faq-section"><div class="faq-title reveal"><p class="edition"><i class="slashes"></i>Store support</p><h2>FAQs</h2></div><div class="faq-list reveal">
+        <details><summary>How do I choose a size?</summary><p>Measure your chest for tops and jackets or your natural waist for bottoms. Use the size guide on each product to compare your measurements in inches. Sizes run from XS to XL.</p></details>
+        <details><summary>How should I care for washed pieces?</summary><p>Check the care label first. For washable printed tees, turn the garment inside out, use a cool gentle cycle and air-dry. Follow the jacket label for its specific fabric and trim.</p></details>
+        <details><summary>Which currency and payment methods do you use?</summary><p>All prices are sample prices in Pakistani rupees (PKR). Demo checkout lets you review your total and complete the preview without entering payment details.</p></details>
+        <details><summary>Do you deliver, and can I track an order?</summary><p>This collection is a storefront demo. Checkout ends with a preview confirmation. Shipping, delivery estimates and parcel tracking would become available when real orders launch.</p></details>
+        <details><summary>Can I return or exchange an item?</summary><p>You can change or remove any piece in your demo bag before checkout. Physical returns and exchanges apply only to fulfilled purchases.</p></details>
+      </div></section>
+    <section id="contact" class="section contact-section"><div class="reveal"><p class="edition">Karachi, Pakistan</p><h2>Contact<br>the studio.</h2></div><div class="contact-info reveal"><p>Sample contact details for the concept store.</p><div><small>Product &amp; sizing enquiries</small><strong>studio@riftyouth.example</strong></div><div><small>Collaborations &amp; shoots</small><strong>collabs@riftyouth.example</strong></div><a class="under" href="#faq">Browse FAQs</a></div></section>
+  </main>
+  <footer>
+    <div class="footer-top">
+      <a href="#top" class="logo">RIFTYOUTH<sup>™</sup></a>
+      <a href="#shop" data-filter="All">Shop all</a><a href="#lookbook">Lookbook</a>
+      <button data-open="guide">Size guide</button><a href="#faq">FAQs</a><a href="#contact">Contact</a><button data-open="info">Store info</button>
+      <a href="#top">Back to top</a>
+    </div>
+    <div class="footer-end"><span>© 2026 RIFTYOUTH</span><span>Concept store · PKR · Demo checkout</span></div>
+  </footer>
+  <dialog id="drawer" aria-labelledby="drawer-title">
+    <div class="drawer-head"><button class="back" hidden>Back</button><h2 id="drawer-title"></h2>
+      <button class="iconbtn" id="close" aria-label="Close"><svg><use href="#cross"/></svg></button>
+    </div>
+    <div id="content"></div>
+  </dialog>
+  <noscript>Enable JavaScript to shop the collection.</noscript>
+</body>
+</html>
